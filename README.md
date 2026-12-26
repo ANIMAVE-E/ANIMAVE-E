@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Rupesh Kumar Das — Study Lab, AI Assist, Android and Web" width="100%" />
+<img src="assets/banner.svg" alt="Rupesh Kumar Das — DevOps Engineer and AI Builder. AWS, Docker, Linux, Kubernetes, CI/CD" width="100%" />
 
-### Hi, I'm Rupesh — I build learning tools with AI.
+### Hi, I'm Rupesh — future DevOps Engineer, building with cloud, automation and AI.
 
 [🌐 neotechco.in](https://neotechco.in) · [▶ Open the live Study Lab board](https://studylab-board-assist1.rdsubham27.workers.dev/public/study/#/board)
 
@@ -79,11 +79,27 @@
 | Android Studio | Cloudflare | GitHub Actions |
 </div>
 
+## ☁️ DevOps — cloud & automation
+
+<div align="center">
+
+| <img src="https://skillicons.dev/icons?i=aws" width="42" height="42" alt="AWS" /> | <img src="https://skillicons.dev/icons?i=azure" width="42" height="42" alt="Azure" /> | <img src="https://skillicons.dev/icons?i=gcp" width="42" height="42" alt="Google Cloud" /> | <img src="https://skillicons.dev/icons?i=linux" width="42" height="42" alt="Linux" /> | <img src="https://skillicons.dev/icons?i=docker" width="42" height="42" alt="Docker" /> | <img src="https://skillicons.dev/icons?i=kubernetes" width="42" height="42" alt="Kubernetes" /> | <img src="https://skillicons.dev/icons?i=terraform" width="42" height="42" alt="Terraform" /> | <img src="https://skillicons.dev/icons?i=ansible" width="42" height="42" alt="Ansible" /> |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| AWS | Azure | Google Cloud | Linux | Docker | Kubernetes | Terraform | Ansible |
+
+| <img src="https://skillicons.dev/icons?i=jenkins" width="42" height="42" alt="Jenkins" /> | <img src="https://skillicons.dev/icons?i=githubactions" width="42" height="42" alt="GitHub Actions" /> | <img src="https://skillicons.dev/icons?i=prometheus" width="42" height="42" alt="Prometheus" /> | <img src="https://skillicons.dev/icons?i=grafana" width="42" height="42" alt="Grafana" /> | <img src="https://skillicons.dev/icons?i=bash" width="42" height="42" alt="Bash" /> | <img src="https://skillicons.dev/icons?i=git" width="42" height="42" alt="Git" /> |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| Jenkins | GitHub Actions | Prometheus | Grafana | Bash | Git |
+
+**Pipeline:** Code → Build → Test → Deploy → Monitor · **IaC:** Terraform · **Config:** Ansible · **Monitoring:** Prometheus + Grafana
+
+</div>
+
 ## <img src="assets/icons/focus.svg" width="22" height="22" alt="" /> Focus
 
+- **DevOps** — AWS, Linux, Docker, Kubernetes, CI/CD, Terraform and monitoring; automating build → deploy → monitor
 - **Study Lab** — AI teaching by drawing, stroke by stroke, like a blackboard
-- **Native Android** — fast, standalone, offline-first apps
-- **AI agents** — models with real tools and clean phone-first UI
+- **AI agents & Android** — models with real tools, fast standalone apps, clean phone-first UI
 
 <div align="center">
 
