@@ -8,30 +8,26 @@
 
 </div>
 
-## Featured projects
+## <img src="assets/icons/projects.svg" width="22" height="22" alt="" /> Featured projects
 
-| Project | What it is |
-|---|---|
-| [**Study Lab — Board + AI Assist**](https://github.com/ANIMAVE-E/studylab-board-assist) | Excalidraw board where an AI teacher draws and explains step by step. Native Android app included. |
-| [**Niyukti**](https://github.com/ANIMAVE-E/niyukti) | PWA for verified government and private-sector job notifications. |
-| [**Kiro Browser Agent**](https://github.com/ANIMAVE-E/kiro-browser-agent) | Browser-agent experiments in JavaScript. |
-| [**Payment Processing System**](https://github.com/ANIMAVE-E/payment-processing-system) | Payment-processing system built in Java. |
+|  | Project | What it is |
+|---|---|---|
+| <img src="assets/icons/board.svg" width="40" height="40" alt="Board" /> | [**Study Lab — Board + AI Assist**](https://github.com/ANIMAVE-E/studylab-board-assist) | Excalidraw board where an AI teacher draws and explains step by step. Native Android app included. |
+| <img src="assets/icons/jobs.svg" width="40" height="40" alt="Jobs" /> | [**Niyukti**](https://github.com/ANIMAVE-E/niyukti) | PWA for verified government and private-sector job notifications. |
+| <img src="assets/icons/browser.svg" width="40" height="40" alt="Browser agent" /> | [**Kiro Browser Agent**](https://github.com/ANIMAVE-E/kiro-browser-agent) | Browser-agent experiments in JavaScript. |
+| <img src="assets/icons/payment.svg" width="40" height="40" alt="Payment" /> | [**Payment Processing System**](https://github.com/ANIMAVE-E/payment-processing-system) | Payment-processing system built in Java. |
 
-## Tech
+## <img src="assets/icons/tech.svg" width="22" height="22" alt="" /> Tech I build with
 
 <div align="center">
 
-<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-<img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-<img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-<img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
-<img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
-<img alt="Supabase" src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
+| <img src="https://skillicons.dev/icons?i=js" width="44" height="44" alt="JavaScript" /> | <img src="https://skillicons.dev/icons?i=ts" width="44" height="44" alt="TypeScript" /> | <img src="https://skillicons.dev/icons?i=react" width="44" height="44" alt="React" /> | <img src="https://skillicons.dev/icons?i=java" width="44" height="44" alt="Java" /> | <img src="https://skillicons.dev/icons?i=androidstudio" width="44" height="44" alt="Android" /> | <img src="https://skillicons.dev/icons?i=py" width="44" height="44" alt="Python" /> | <img src="https://skillicons.dev/icons?i=cloudflare" width="44" height="44" alt="Cloudflare" /> |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| JavaScript | TypeScript | React | Java | Android | Python | Cloudflare |
 
 </div>
 
-## Focus
+## <img src="assets/icons/focus.svg" width="22" height="22" alt="" /> Focus
 
 - **Study Lab** — AI teaching by drawing, stroke by stroke, like a blackboard
 - **Native Android** — fast, standalone, offline-first apps
