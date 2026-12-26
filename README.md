@@ -18,7 +18,7 @@
 |:---:|:---:|:---:|:---:|
 | HTML | CSS | Vanilla JS | Cloudflare Pages |
 
-**Board:** Excalidraw · **AI models:** Meta · Gemini · Claude · ChatGPT
+**Also:** React · Vite · TypeScript · Supabase · **Board:** Excalidraw · **AI models:** Meta · Gemini · Claude · ChatGPT
 
 </div>
 
@@ -31,14 +31,52 @@
 | <img src="assets/icons/browser.svg" width="40" height="40" alt="Browser agent" /> | [**Kiro Browser Agent**](https://github.com/ANIMAVE-E/kiro-browser-agent) | Browser-agent experiments in JavaScript. |
 | <img src="assets/icons/payment.svg" width="40" height="40" alt="Payment" /> | [**Payment Processing System**](https://github.com/ANIMAVE-E/payment-processing-system) | Payment-processing system built in Java. |
 
-## <img src="assets/icons/tech.svg" width="22" height="22" alt="" /> Tech I build with
+## <img src="assets/icons/tech.svg" width="22" height="22" alt="" /> Tech stack
 
 <div align="center">
 
-| <img src="https://skillicons.dev/icons?i=js" width="44" height="44" alt="JavaScript" /> | <img src="https://skillicons.dev/icons?i=ts" width="44" height="44" alt="TypeScript" /> | <img src="https://skillicons.dev/icons?i=react" width="44" height="44" alt="React" /> | <img src="https://skillicons.dev/icons?i=java" width="44" height="44" alt="Java" /> | <img src="https://skillicons.dev/icons?i=androidstudio" width="44" height="44" alt="Android" /> | <img src="https://skillicons.dev/icons?i=py" width="44" height="44" alt="Python" /> | <img src="https://skillicons.dev/icons?i=cloudflare" width="44" height="44" alt="Cloudflare" /> |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| JavaScript | TypeScript | React | Java | Android | Python | Cloudflare |
+**Languages**
 
+| <img src="https://skillicons.dev/icons?i=js" width="42" height="42" alt="JavaScript" /> | <img src="https://skillicons.dev/icons?i=ts" width="42" height="42" alt="TypeScript" /> | <img src="https://skillicons.dev/icons?i=html" width="42" height="42" alt="HTML" /> | <img src="https://skillicons.dev/icons?i=css" width="42" height="42" alt="CSS" /> | <img src="https://skillicons.dev/icons?i=java" width="42" height="42" alt="Java" /> | <img src="https://skillicons.dev/icons?i=kotlin" width="42" height="42" alt="Kotlin" /> | <img src="https://skillicons.dev/icons?i=py" width="42" height="42" alt="Python" /> | <img src="https://skillicons.dev/icons?i=bash" width="42" height="42" alt="Bash" /> |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| JavaScript | TypeScript | HTML | CSS | Java | Kotlin | Python | Bash |
+
+| <img src="https://skillicons.dev/icons?i=md" width="42" height="42" alt="Markdown" /> |
+|:---:|
+| Markdown |
+**Frontend & Web**
+
+| <img src="https://skillicons.dev/icons?i=react" width="42" height="42" alt="React" /> | <img src="https://skillicons.dev/icons?i=vite" width="42" height="42" alt="Vite" /> | <img src="https://skillicons.dev/icons?i=tailwind" width="42" height="42" alt="Tailwind" /> | <img src="https://skillicons.dev/icons?i=nodejs" width="42" height="42" alt="Node.js" /> | <img src="https://skillicons.dev/icons?i=npm" width="42" height="42" alt="npm" /> | <img src="https://skillicons.dev/icons?i=express" width="42" height="42" alt="Express" /> | <img src="https://cdn.simpleicons.org/excalidraw" width="42" height="42" alt="Excalidraw" /> |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| React | Vite | Tailwind | Node.js | npm | Express | Excalidraw |
+**Mobile**
+
+| <img src="https://skillicons.dev/icons?i=androidstudio" width="42" height="42" alt="Android Studio" /> | <img src="https://skillicons.dev/icons?i=gradle" width="42" height="42" alt="Gradle" /> | <img src="https://skillicons.dev/icons?i=firebase" width="42" height="42" alt="Firebase" /> |
+|:---:|:---:|:---:|
+| Android Studio | Gradle | Firebase |
+**Backend & Cloud**
+
+| <img src="https://skillicons.dev/icons?i=cloudflare" width="42" height="42" alt="Cloudflare" /> | <img src="https://skillicons.dev/icons?i=supabase" width="42" height="42" alt="Supabase" /> | <img src="https://skillicons.dev/icons?i=postgres" width="42" height="42" alt="Postgres" /> | <img src="https://skillicons.dev/icons?i=sqlite" width="42" height="42" alt="SQLite" /> | <img src="https://skillicons.dev/icons?i=docker" width="42" height="42" alt="Docker" /> | <img src="https://skillicons.dev/icons?i=linux" width="42" height="42" alt="Linux" /> | <img src="https://skillicons.dev/icons?i=githubactions" width="42" height="42" alt="GitHub Actions" /> |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| Cloudflare | Supabase | Postgres | SQLite | Docker | Linux | GitHub Actions |
+**Tools**
+
+| <img src="https://skillicons.dev/icons?i=git" width="42" height="42" alt="Git" /> | <img src="https://skillicons.dev/icons?i=github" width="42" height="42" alt="GitHub" /> | <img src="https://skillicons.dev/icons?i=vscode" width="42" height="42" alt="VS Code" /> | <img src="https://skillicons.dev/icons?i=figma" width="42" height="42" alt="Figma" /> | <img src="https://skillicons.dev/icons?i=postman" width="42" height="42" alt="Postman" /> |
+|:---:|:---:|:---:|:---:|:---:|
+| Git | GitHub | VS Code | Figma | Postman |
+</div>
+
+## <img src="assets/icons/ai.svg" width="22" height="22" alt="" /> AI tools I build with
+
+<div align="center">
+
+| <img src="assets/icons/kiro.svg" width="42" height="42" alt="Kiro" /> | <img src="https://cdn.simpleicons.org/meta" width="42" height="42" alt="Meta AI" /> | <img src="https://cdn.simpleicons.org/googlegemini" width="42" height="42" alt="Gemini" /> | <img src="https://cdn.simpleicons.org/claude" width="42" height="42" alt="Claude" /> | <img src="assets/icons/chatgpt.svg" width="42" height="42" alt="ChatGPT" /> | <img src="https://cdn.simpleicons.org/githubcopilot" width="42" height="42" alt="Copilot" /> | <img src="https://cdn.simpleicons.org/cursor" width="42" height="42" alt="Cursor" /> | <img src="https://skillicons.dev/icons?i=vscode" width="42" height="42" alt="VS Code" /> |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| Kiro | Meta AI | Gemini | Claude | ChatGPT | Copilot | Cursor | VS Code |
+
+| <img src="https://skillicons.dev/icons?i=androidstudio" width="42" height="42" alt="Android Studio" /> | <img src="https://skillicons.dev/icons?i=cloudflare" width="42" height="42" alt="Cloudflare" /> | <img src="https://skillicons.dev/icons?i=githubactions" width="42" height="42" alt="GitHub Actions" /> |
+|:---:|:---:|:---:|
+| Android Studio | Cloudflare | GitHub Actions |
 </div>
 
 ## <img src="assets/icons/focus.svg" width="22" height="22" alt="" /> Focus
