@@ -4,7 +4,21 @@
 
 ### Hi, I'm Rupesh — I build learning tools with AI.
 
-[▶ Open the live Study Lab board](https://studylab-board-assist1.rdsubham27.workers.dev/public/study/#/board)
+[🌐 neotechco.in](https://neotechco.in) · [▶ Open the live Study Lab board](https://studylab-board-assist1.rdsubham27.workers.dev/public/study/#/board)
+
+</div>
+
+## <img src="assets/icons/neotech.svg" width="22" height="22" alt="" /> Neotech — my website
+
+**[neotechco.in](https://neotechco.in)** is my home on the web. Inside it, **[Study Lab](https://neotechco.in/study)** is my personal learning site — AI Engineer, DevOps and SDE learning paths, labs, and an Excalidraw board where AI Assist teaches by drawing and explaining step by step.
+
+<div align="center">
+
+| <img src="https://skillicons.dev/icons?i=html" width="40" height="40" alt="HTML" /> | <img src="https://skillicons.dev/icons?i=css" width="40" height="40" alt="CSS" /> | <img src="https://skillicons.dev/icons?i=js" width="40" height="40" alt="JavaScript" /> | <img src="https://skillicons.dev/icons?i=cloudflare" width="40" height="40" alt="Cloudflare" /> |
+|:---:|:---:|:---:|:---:|
+| HTML | CSS | Vanilla JS | Cloudflare Pages |
+
+**Board:** Excalidraw · **AI models:** Meta · Gemini · Claude · ChatGPT
 
 </div>
 
