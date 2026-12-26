@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1026"/><stop offset=".55" stop-color="#1b1440"/><stop offset="1" stop-color="#3b1d7a"/></linearGradient>
+<linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b7cff"/><stop offset="1" stop-color="#38e1c6"/></linearGradient></defs>
+<rect width="1200" height="300" rx="28" fill="url(#g)"/>
+<circle cx="1050" cy="40" r="150" fill="#8b7cff" opacity=".18"/><circle cx="1120" cy="260" r="110" fill="#38e1c6" opacity=".14"/>
+<g fill="none" stroke="#ffffff" stroke-opacity=".14"><path d="M0 240 C300 180 500 300 800 220 S1150 180 1200 210"/><path d="M0 270 C300 210 550 320 850 250 S1150 220 1200 240"/></g>
+<text x="64" y="108" font-family="Segoe UI,Arial,sans-serif" font-size="54" font-weight="800" fill="#ffffff">RUPESH KUMAR DAS</text>
+<text x="66" y="152" font-family="Segoe UI,Arial,sans-serif" font-size="27" fill="#cfc8ff">Building Study Lab · AI Assist · Android · Web</text>
+<rect x="66" y="182" width="520" height="8" rx="4" fill="url(#a)"/>
+<text x="66" y="232" font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#aeb8e8">Excalidraw boards that teach  •  Agents that draw  •  Apps that run offline</text>
+<g font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700"><rect x="900" y="96" width="196" height="46" rx="23" fill="#ffffff" opacity=".12"/><text x="932" y="126" fill="#fff">✦ ANIMAVE-E</text></g>
+</svg>
